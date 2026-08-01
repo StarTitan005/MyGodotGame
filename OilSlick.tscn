@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dx2t0bjhjhkxx"]
+
+[ext_resource type="Script" uid="uid://c0e0tbm3diwo5" path="res://oil_slick.gd" id="1_2cavs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f63wh"]
+size = Vector2(80, 50)
+
+[node name="OilSlick" type="Area2D" unique_id=503947259]
+script = ExtResource("1_2cavs")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2073224698]
+offset_left = -40.0
+offset_top = -25.0
+offset_right = 40.0
+offset_bottom = 25.0
+color = Color(0.17918241, 0.0004173658, 0.36923805, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=777452024]
+shape = SubResource("RectangleShape2D_f63wh")

@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://5ewsgqmhaqme"]
+
+[ext_resource type="Script" uid="uid://cnqn0w7s3w4y0" path="res://hud.gd" id="1_k5de2"]
+
+[node name="HUD" type="Control" unique_id=604507235]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k5de2")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=644928930]
+
+[node name="ProximityBar" type="ProgressBar" parent="CanvasLayer" unique_id=359175171]
+custom_minimum_size = Vector2(300, 25)
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 20.0
+offset_right = 150.0
+offset_bottom = 47.0
+grow_horizontal = 2
+min_value = 65.0
+max_value = 500.0
+value = 500.0
+
+[node name="SpeedLabel" type="Label" parent="CanvasLayer" unique_id=1023936229]
+custom_minimum_size = Vector2(250, 40)
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -568.0
+offset_right = 320.0
+offset_bottom = -528.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 24
+text = "SPEED: 100 KM/H"
+vertical_alignment = 2

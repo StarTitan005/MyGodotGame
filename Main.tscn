@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://k5r64ecq0atk"]
+
+[ext_resource type="Script" uid="uid://b4uhlhyyb7f4r" path="res://main.gd" id="1_cm0pq"]
+[ext_resource type="Script" uid="uid://4kbccx8u28g" path="res://grid_background.gd" id="1_uu6xs"]
+[ext_resource type="PackedScene" uid="uid://b812dpp75qx4a" path="res://PlayerCar.tscn" id="2_r0du0"]
+[ext_resource type="PackedScene" uid="uid://cl6o5ce06xu" path="res://ChaserCar.tscn" id="4_fos0i"]
+[ext_resource type="PackedScene" uid="uid://5ewsgqmhaqme" path="res://HUD.tscn" id="5_fos0i"]
+[ext_resource type="PackedScene" uid="uid://dx2t0bjhjhkxx" path="res://OilSlick.tscn" id="6_3dxm6"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_f63wh"]
+
+[node name="Main" type="Node2D" unique_id=1658519181]
+script = ExtResource("1_cm0pq")
+
+[node name="GridBackground" type="Node2D" parent="." unique_id=278210946]
+script = ExtResource("1_uu6xs")
+
+[node name="PlayerCar" parent="." unique_id=293146106 instance=ExtResource("2_r0du0")]
+
+[node name="ChaserCar" parent="." unique_id=17120741 instance=ExtResource("4_fos0i")]
+position = Vector2(0, 200)
+
+[node name="HUD" parent="." unique_id=604507235 instance=ExtResource("5_fos0i")]
+
+[node name="LeftWall" type="StaticBody2D" parent="." unique_id=579683914]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall" unique_id=910783300]
+position = Vector2(-600, 0)
+shape = SubResource("WorldBoundaryShape2D_f63wh")
+
+[node name="RightWall" type="StaticBody2D" parent="." unique_id=446657166]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall" unique_id=1281242630]
+position = Vector2(600, 0)
+shape = SubResource("WorldBoundaryShape2D_f63wh")
+
+[node name="OilSlick" parent="." unique_id=503947259 instance=ExtResource("6_3dxm6")]
+position = Vector2(0, -400)
+
+[node name="OilSlick2" parent="." unique_id=1045129640 instance=ExtResource("6_3dxm6")]
+position = Vector2(-150, -800)
+
+[node name="OilSlick3" parent="." unique_id=6401858 instance=ExtResource("6_3dxm6")]
+position = Vector2(150, -1200)

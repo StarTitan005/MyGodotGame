@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cl6o5ce06xu"]
+
+[ext_resource type="Script" uid="uid://cjpwvros7r861" path="res://chaser_car.gd" id="1_ad1ip"]
+
+[node name="ChaserCar" type="CharacterBody2D" unique_id=17120741]
+script = ExtResource("1_ad1ip")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2015015903]
+offset_left = -20.0
+offset_top = -35.0
+offset_right = 20.0
+offset_bottom = 35.0
+color = Color(1, 0, 0, 1)

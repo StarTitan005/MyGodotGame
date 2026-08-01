@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b812dpp75qx4a"]
+
+[ext_resource type="Script" uid="uid://3w07xnyuswi4" path="res://player_car.gd" id="1_q30tf"]
+
+[node name="PlayerCar" type="CharacterBody2D" unique_id=293146106]
+script = ExtResource("1_q30tf")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1168266550]
+offset_left = -20.0
+offset_top = -35.0
+offset_right = 20.0
+offset_bottom = 35.0
+color = Color(0.16470589, 1, 1, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=789714977]
+position_smoothing_enabled = true
